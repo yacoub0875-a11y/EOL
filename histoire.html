@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Histoire & Suivi</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<h1>Histoire de la station & suivi</h1>
+
+<section class="historique">
+<h2>Historique</h2>
+<p>La station a été fondée par Mr Doumbia en 2010. Depuis, elle a développé des services mobiles de carburant pour répondre à la demande croissante et optimiser l’expérience client.</p>
+</section>
+
+<section class="suivi">
+<h2>Suivi des ventes</h2>
+<canvas id="suiviChart"></canvas>
+</section>
+
+<a href="menu.html">Retour au menu</a>
+<script>
+const ctx = document.getElementById('suiviChart').getContext('2d');
+new Chart(ctx, {
+    type: 'line',
+    data: {
+        labels: ['Jour', 'Semaine', 'Mois', 'Trimestre', 'Semestre', 'Année'],
+        datasets: [{
+            label: 'Ventes (Litres)',
+            data: [500, 3500, 14000, 42000, 84000, 168000],
+            backgroundColor: 'rgba(0,200,83,0.2)',
+            borderColor: 'rgba(0,200,83,1)',
+            borderWidth: 2
+        }]
+    },
+    options: { responsive: true }
+});
+</script>
+</body>
+</html>

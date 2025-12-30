@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Étude du marché pétrolier</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1>Étude et Analyse du marché pétrolier</h1>
+
+<section class="marche-info">
+<img src="raffinerie.jpg" alt="Raffinerie pétrole" class="marche-img">
+<h2>Informations clés</h2>
+<ul>
+<li>Principaux producteurs : Arabie Saoudite, Russie, USA, Nigeria.</li>
+<li>Principaux consommateurs : USA, Chine, Europe.</li>
+<li>Types de pétrole : Brent, WTI, Gazoil, Essence.</li>
+</ul>
+<p>Pour approfondir :</p>
+<ul>
+<li><a href="https://www.google.com/search?q=oil+market+analysis" target="_blank">Google</a></li>
+<li><a href="https://fr.wikipedia.org/wiki/P%C3%A9trole" target="_blank">Wikipedia</a></li>
+<li><a href="https://www.ask.com/web?q=oil+market" target="_blank">Ask.com</a></li>
+</ul>
+</section>
+
+<section class="analyse">
+<h2>Tendance des prix du pétrole</h2>
+<canvas id="prixChart"></canvas>
+</section>
+
+<a href="menu.html" class="btn menu-btn">Retour au menu</a>
+
+<script>
+const ctx = document.getElementById('prixChart').getContext('2d');
+new Chart(ctx, {
+type: 'line',
+data: {
+labels: ['Jan', 'Fév', 'Mar', 'Avr', 'Mai', 'Juin'],
+datasets: [{
+label: 'Prix moyen ($/baril)',
+data: [70, 72, 75, 74, 78, 80],
+backgroundColor: 'rgba(0,123,255,0.2)',
+borderColor: 'rgba(0,123,255,1)',
+borderWidth: 2
+}]
+},
+options: { responsive: true }
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Ventes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Gestion des Ventes</h1>
+<div class="form">
+    <input type="text" id="pompe" placeholder="Numéro de la pompe">
+    <select id="carburant">
+        <option value="Gazoil">Gazoil</option>
+        <option value="Essence">Essence</option>
+        <option value="Petrol">Petrol</option>
+    </select>
+    <input type="number" id="indexAvant" placeholder="Index précédent">
+    <input type="number" id="indexActuel" placeholder="Index actuel">
+    <input type="number" id="prix" placeholder="Prix par litre" value="100">
+    <button onclick="ajouterVente()">Ajouter Vente</button>
+</div>
+
+<h2>Ventes enregistrées</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Pompe</th><th>Carburant</th><th>Index Précédent</th><th>Index Actuel</th>
+            <th>Différence (Litres)</th><th>Montant</th><th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="listeVentes"></tbody>
+</table>
+
+<h2>Total par carburant</h2>
+<table>
+    <thead>
+        <tr><th>Carburant</th><th>Total Litres</th><th>Total Montant</th></tr>
+    </thead>
+    <tbody id="totaux"></tbody>
+</table>
+
+<a href="menu.html">Retour au menu</a>
+<script src="app.js"></script>
+</body>
+</html>
